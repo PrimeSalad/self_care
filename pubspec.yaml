@@ -1,0 +1,34 @@
+name: self_care
+description: self_care
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=2.18.0 <3.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  google_fonts: ^4.0.3
+  confetti: ^0.7.0
+  audioplayers: ^6.1.0
+  shared_preferences: ^2.2.2 # ✅ Correct placement
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/images/dirtyteeth.png
+    - assets/images/dirtface.png
+    - assets/images/chew.png
+    - assets/images/menu.png
+    - assets/images/livingr_normal.png
+    - assets/images/logo.png
+    - assets/music/
+    - assets/music/bgm.mp3
